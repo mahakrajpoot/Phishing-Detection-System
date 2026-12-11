@@ -1,0 +1,12 @@
+{
+    "Selected_Model": "ExtraTrees",
+    "Accuracy": 0.9959873403413586,
+    "Phishing_Precision": 0.9985178198477397,
+    "Phishing_Recall": 0.9919684090756977,
+    "Phishing_F1": 0.995232339511147,
+    "ROC_AUC": 0.9979821136806615,
+    "True_Positives": 14821,
+    "False_Negatives": 120,
+    "False_Positives": 22,
+    "True_Negatives": 20425
+}
