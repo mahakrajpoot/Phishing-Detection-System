@@ -1,0 +1,13 @@
+URL,Prediction,Phishing_Probability,Risk_Level_Current
+https://www.netflix.com,Legitimate,1.17,Low
+https://www.netflix.com/,Phishing,89.35,High
+https://www.netflix.com/in/,Phishing,91.48,High
+https://www.netflix.com/in/login,Phishing,98.06,High
+https://www.google.com,Legitimate,0.94,Low
+https://www.google.com/,Phishing,88.5,High
+https://www.google.com/search?q=test,Phishing,99.27,High
+https://www.amazon.com,Legitimate,0.94,Low
+https://www.wikipedia.org,Legitimate,1.2,Low
+https://secure-login-netflix.example.com,Phishing,84.13,High
+https://netflix.com.fake-site.example,Legitimate,9.58,Low
+http://192.168.1.1/login,Phishing,100.0,High

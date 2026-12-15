@@ -1,0 +1,22 @@
+{
+    "model": "ExtraTreesClassifier",
+    "split_method": "registrable_domain_group_split",
+    "label_mapping": {
+        "0": "Phishing",
+        "1": "Legitimate"
+    },
+    "validation": {
+        "accuracy": 0.9910901908044045,
+        "phishing_precision": 0.9978319427107286,
+        "phishing_recall": 0.9815808181994442,
+        "phishing_f1": 0.9896396689906822,
+        "roc_auc": 0.9967913451131646
+    },
+    "test": {
+        "accuracy": 0.9970214607571091,
+        "phishing_precision": 0.9992620315217964,
+        "phishing_recall": 0.9945960125918153,
+        "phishing_f1": 0.9969235623570245,
+        "roc_auc": 0.998299408015718
+    }
+}

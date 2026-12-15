@@ -1,0 +1,4 @@
+Split,Records,Unique_Domains,Phishing,Legitimate
+Train,160823,122747,66412,94411
+Validation,35691,26303,15473,20218
+Test,39281,26303,19060,20221

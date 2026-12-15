@@ -1,0 +1,12 @@
+URL,Prediction,Phishing_Probability
+https://www.netflix.com,Legitimate,1.52
+https://www.netflix.com/,Phishing,89.07
+https://www.netflix.com/in/,Phishing,92.47
+https://www.google.com,Legitimate,1.54
+https://www.google.com/,Phishing,89.17
+https://www.google.com/search?q=test,Phishing,98.95
+https://www.amazon.com,Legitimate,1.54
+https://www.wikipedia.org/,Phishing,89.89
+https://secure-login-netflix.example.com,Phishing,81.87
+https://netflix.com.fake-site.example,Legitimate,7.95
+http://192.168.1.1/login,Phishing,99.92

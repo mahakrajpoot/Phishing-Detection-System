@@ -22,7 +22,7 @@ def extract_url_features(url):
     parsed = urlsplit(normalized_url)
 
     hostname = (parsed.hostname or "").lower()
-    path = parsed.path or ""
+    path = parsed.path.rstrip("/") or ""
     query = parsed.query or ""
 
     url_lower = original_url.lower()
